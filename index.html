@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-apple"></div>
+    <div class="bg-banana"></div>
+    <div class="bg-mango"></div>
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#" class="nav__logo">Fruits</a>
+                <div class="nav__menu">
+                    <ul class="nav__list">
+                        <li class="nav__link active__link">
+                            <a href="#">Home</a>
+                        </li>
+                        <li class="nav__link">
+                            <a href="#">About</a>
+                        </li>
+                        <li class="nav__link">
+                            <a href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            <!-- NAV TOGGLE -->
+             <div class="nav__toggle">
+                <i class="ri-menu-line"></i>
+             </div>
+        </nav>
+    </header>
+    <main class="main" id="main">
+        <section class="fruits container">
+
+            <div class="apple-content fruits-content">
+                <img src="img/apple.png" alt="apple" class="apple-img fruit-img">
+                <div class="fruits-text">
+                    <h1 class="fruit-title">
+                        Apple — Natural Energy
+                    </h1>
+                    <p class="fruit-description">
+                        Crisp and juicy apples are a perfect source of natural energy.
+                        Rich in fiber, vitamins, and antioxidants, they support heart health and help you stay active throughout the day.
+                    </p>
+                    <p class="fruit-info">
+                        Improves digestion, boosts immunity <br> 52 kcal per 100 g
+                    </p>
+                </div>
+            </div>
+
+            <div class="banana-content fruits-content hidden">
+                <img src="img/banana.png" alt="apple" class="apple-img fruit-img">
+                <div class="fruits-text">
+                    <h1 class="fruit-title">
+                        Banana — Power for Your Day
+                    </h1>
+                    <p class="fruit-description">
+                        Soft and nutritious bananas make an ideal on-the-go snack.
+                        Packed with potassium and magnesium, they support muscle function and help restore energy.
+                    </p>
+                    <p class="fruit-info">
+                        increases endurance, supports the nervous system <br> 96 kcal per 100 g
+                    </p>
+                </div>
+            </div>
+
+            <div class="mango-content fruits-content hidden">
+                <img src="img/mango.png" alt="apple" class="apple-img fruit-img">
+                <div class="fruits-text">
+                    <h1 class="fruit-title">
+                        Mango — Taste of the Tropics
+                    </h1>
+                    <p class="fruit-description">
+                        Sweet and aromatic mango combines exotic flavor with refreshing freshness.
+                        High in vitamins, it promotes healthy skin and brings a sunny mood any time of the year.
+                    </p>
+                    <p class="fruit-info">
+                        improves vision, strengthens immunity <br> 60 kcal per 100 g
+                    </p>
+                </div>
+            </div>
+        </section>
+        <div class="buttons">
+                <button type="button" class="btn-fruit active btn-apple">
+                    <img src="img/apple.png" alt="">
+                </button>
+
+                <button type="button" class="btn-fruit btn-banana" id="btn-banana">
+                    <img src="img/banana.png" alt="">
+                </button>
+
+                <button type="button" class="btn-fruit btn-mango">
+                    <img src="img/mango.png" alt="">
+                </button>
+            </div>
+        <div class="social">
+            <ul class="social__list">
+                <li>
+                    <i class="ri-github-fill"></i>
+                </li>
+                <li>
+                    <i class="ri-telegram-fill"></i>
+                </li>
+            </ul>
+        </div>
+    </main>
+    <footer class="footer" id="footer">
+        <div class="copy">
+            <p>© All Rights Reserved | Cherk.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
